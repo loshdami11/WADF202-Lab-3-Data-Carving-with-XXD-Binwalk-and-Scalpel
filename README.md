@@ -118,21 +118,39 @@
 <img width="1000" height="727" alt="image" src="https://github.com/user-attachments/assets/f3d54c98-7fea-4b8e-9fff-728526070866" />
 
 
-* **Visual Verification & Hash Record of Recovered JPEG Images:**
 
-| Carved Artifact | Folder | Dimensions / Size | MD5 Hash | SHA-256 Hash | Visual Content Description |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| `00000000.jpg` | `jpg-2-0/` | `1920 × 1080` (`3.0 MB`) | `280d788eb3d1d48b93e88374440b1cc9` | `df36e6bcb12c782ab67a6662b5d8d306383cfe67ca050485a0f97d2db1aff293` | University of Baltimore ("B 1925 UNIVERSITY OF BALTIMORE") promotional banner with red/blue duotone statue portrait |
-| `00000008.jpg` | `jpg-3-0/` | JFIF JPEG | `6ea7a6c2e3988a8147e58caee15dc9d6` | `3eeeb18dbaaf50a6ae3cbb7630bd7fe426b317eb79fc951f3a6ceb601f8639d1` | Close-up photograph of an orange-and-white tabby kitten on its back with paw raised (`i-love-cats-cute-cats.jpg`) |
-```[cite: 18, 19, 20, 21]
 
-### Screenshots to Drop at the Bottom of Part F
-Drag and drop these **5 screenshots** right underneath your **Part F** section in GitHub `README.md` (in this order):
-1. `image_816e29.png` — `grep` active rules in `scalpel.conf` and `scalpel` carving execution (`291` files carved)[cite: 17]
-2. `image_8179ea.jpg` — `audit.txt` output (`Chop: NO`) and MD5 hashes for `00000000.jpg` and `00000008.jpg`[cite: 21]
-3. `image_817262.jpg` — `sha256sum` of all 17 carved JPEGs and post-carving MD5 verification of `usb_fat_carving.001` (`ba4a1d0ba49f4a6667b00a3b3e85e604`)[cite: 18]
-4. `image_8175ea.jpg` — Visual verification of recovered `00000000.jpg` (University of Baltimore banner)[cite: 19]
-5. `image_817910.jpg` — Visual verification of recovered `00000008.jpg` (tabby kitten photograph)[cite: 20]
+
+![scalpel screenshot](https://github.com/user-attachments/assets/9bdd41f8-4ab4-452a-a9c6-f9c8e1c8ce76)
+
+![MD5 screenshot](https://github.com/user-attachments/assets/db4d012f-8609-49e7-a6c2-7a09559a9b26)
+
+![SHA256 Screenshot](https://github.com/user-attachments/assets/460d996a-8be9-4238-9827-931158bb5146)
+
+![Tabby kitten recovered JPEG](https://github.com/user-attachments/assets/9ac6706a-55bc-4c86-ad5e-237ed9c94f7f)
+
+![University of Baltimore banner](https://github.com/user-attachments/assets/c7752964-46cd-45dd-8e33-e11ffe626bbf)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
